@@ -1,12 +1,52 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Bedoy’s Bakery (unofficial design concept)</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chonburi&family=Source+Sans+3:wght@400;600;700&display=swap"><link rel="stylesheet" href="../style.css"><style>:root{--bg:#fff1f3;--ink:#4a1530;--c1:#c2185b;--c2:#f48fb1;--btn:#c2185b;--on:#fff;--kc:#c2185b;--ff:'Chonburi';--card:#ffffffb8;--line:#00000022}</style></head><body class="center">
-<div class="note">Unofficial design concept. Not made by or affiliated with Bedoy’s Bakery.</div>
-<header class="w"><nav><a class="brand" href="#top">Bedoy’s Bakery</a><div><a href="#menu">Menu</a><a href="#story">Our story</a><a href="#find">Find us</a></div></nav></header>
-<main id="top"><div class="hero w"><div><p class="k">Panadería · San Antonio · Desde 1961</p><h1>Pan dulce, four generations in the making.</h1><p class="s">Conchas, cuernitos and polvorones baked by the Bedoy family.</p><div class="cta"><a class="b" href="#find">Find us</a><a class="b o" href="#menu">See the menu</a></div></div><div class="art" aria-hidden="true"><svg viewBox="0 0 400 400"><circle cx="200" cy="205" r="170" fill="#c98645"/><g><circle cx="200" cy="195" r="158" fill="var(--c2)"/><g fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="9" stroke-linecap="round"><path d="M200 350C200 250 200 140 200 40"/><path d="M200 350C160 260 130 150 132 54"/><path d="M200 350C240 260 270 150 268 54"/><path d="M200 350C120 290 70 200 72 105"/><path d="M200 350C280 290 330 200 328 105"/><path d="M200 350C110 325 55 270 43 200"/><path d="M200 350C290 325 345 270 357 200"/></g></g></svg></div></div>
-<div class="facts"><div class="w"><span>Family-run since 1961</span><span>Two San Antonio bakeries</span><span>Open from 6 am</span></div></div>
-<section id="menu"><div class="w"><h2>In the case</h2><div class="cards"><div><h3>Conchas</h3><p>White, pink, yellow and chocolate</p></div><div><h3>Cuernitos</h3><p>Crumbly, airy little horns</p></div><div><h3>Polvorones</h3><p>Pink, vanilla, chocolate or cinnamon</p></div><div><h3>Rosca de Reyes</h3><p>The original family recipe</p></div><div><h3>Pan de Muerto</h3><p>A Bedoy tradition for Día de los Muertos</p></div><div><h3>Events</h3><p>Family gatherings to corporate meetings</p></div></div></div></section>
-<section id="story" class="story"><div class="w"><h2>A recipe carried from Mexico</h2><p>Manuel Bedoy learned to bake sweet bread from his father in Mexico. He and Emma opened their own bakery in 1961, and the family has been part of San Antonio’s holidays ever since, from Roscas de Reyes to Pan de Muerto.</p></div></section>
-<section id="find"><div class="w"><h2>Locations &amp; hours</h2><div class="locs"><div><h3>Hildebrand</h3><p>803 W. Hildebrand, San Antonio, TX 78212</p><p>Daily 6am–8pm</p><p><a href="tel:+12107362253">210-736-2253</a></p></div><div><h3>Hillcrest</h3><p>2714 Hillcrest, San Antonio, TX 78228</p><p>Tue–Sun 6am–8pm</p><p><a href="tel:+12103612253">210-361-2253</a></p></div></div></div></section></main>
-<footer><div class="w">Design concept only. Business details were taken from the restaurant’s own public website in December 2026 and should be confirmed before use.</div></footer>
-<div class="bar"><a class="b" href="tel:+12107362253">Call 210-736-2253</a></div></body></html>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Figtree:wght@400;600;800&display=swap">
+<style>
+:root{--choc:#25110a;--cream:#fff7ea;--red:#c92a1a;--sugar:#ffd9a8}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{background:var(--cream);color:var(--choc);font:400 18px/1.55 Figtree,system-ui,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}a{color:inherit}a:focus-visible{outline:3px solid var(--sugar);outline-offset:3px}
+h1,h2,.brand,.year{font-family:Shrikhand,Georgia,serif;font-weight:400;line-height:1;text-wrap:balance}
+.note{background:var(--choc);color:var(--cream);font-size:14px;text-align:center;padding:8px 16px}
+.w{width:min(1240px,100% - 48px);margin:auto}
+.hero{position:relative;min-height:min(860px,calc(100vh - 38px));display:flex;flex-direction:column;color:#fff;background:var(--choc);overflow:hidden}
+.hero>img{position:absolute;inset:0;object-position:0 70%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#25110a00 28%,#25110ad9 66%,#25110af2),linear-gradient(#25110acc,#25110a00 24%)}
+.hero>.w{position:relative;z-index:1}.hero>.w:not(.say){margin-block:0}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}.brand{font-size:30px;text-decoration:none}nav div{display:flex;gap:28px;align-items:center}nav div a{font-weight:600;text-decoration:none}
+.say{margin-block:auto;padding:40px 0 56px;display:flex;justify-content:flex-end}.say>div{width:min(560px,100%)}
+h1{font-size:clamp(50px,6.6vw,96px)}.say p{font-size:21px;margin:22px 0 30px;max-width:30em}
+.btns{display:flex;flex-wrap:wrap;gap:12px}.b{display:inline-block;padding:15px 26px;border-radius:99px;font-weight:800;text-decoration:none;background:var(--red);color:#fff}.b.l{background:#fff;color:var(--choc)}
+.check{height:28px;background:repeating-linear-gradient(90deg,#c92a1a99 0 14px,#0000 14px 28px),repeating-linear-gradient(#c92a1a99 0 14px,#0000 14px 28px),#fff}
+.case{padding:88px 0 96px}h2{font-size:clamp(40px,5.2vw,72px)}.case .top{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:36px}.case .top p{max-width:25em}
+.grid{display:grid;grid-template-columns:1.35fr 1fr 1fr;grid-template-rows:330px 330px;gap:14px}
+.grid figure{position:relative;margin:0;overflow:hidden;border-radius:6px}.grid .big{grid-row:span 2}.grid .wide{grid-column:span 2}
+.grid figcaption{position:absolute;inset:auto 0 0;padding:70px 22px 18px;color:#fff;background:linear-gradient(#25110a00,#25110ae6)}.grid b{display:block;font:400 30px/1.1 Shrikhand,serif}.big b{font-size:46px}
+.more{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}.more div{background:var(--red);color:#fff;border-radius:6px;padding:28px}.more b{display:block;font:400 30px/1.1 Shrikhand,serif;margin-bottom:8px}
+.story{background:var(--choc);color:var(--cream);display:grid;grid-template-columns:1fr 1.1fr}.story .pic{min-height:760px}.story .txt{padding:88px max(24px,calc((100vw - 1240px)/2)) 88px 72px;align-self:center}
+.year{font-size:clamp(110px,15vw,220px);color:var(--sugar);margin-bottom:12px}.story h2{font-size:clamp(34px,3.6vw,52px);margin-bottom:22px}.story p+p{margin-top:16px}.story p{max-width:33em}
+.shops{padding:96px 0}.shops h2{margin-bottom:40px}.two{display:grid;grid-template-columns:1fr 1fr;gap:24px}.shop{background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 1px 0 #25110a1f,0 14px 40px #25110a14}.shop .in{padding:32px}
+.shop h3{font:400 38px/1.1 Shrikhand,serif;margin-bottom:14px}.shop .hrs{font-weight:800;font-size:22px}.shop .btns{margin-top:22px}.shop .l{background:var(--cream)}
+.party{background:var(--red);color:#fff;padding:72px 0}.party .w{display:flex;justify-content:space-between;align-items:center;gap:40px}.party p{max-width:34em;margin-top:14px}.party .b{white-space:nowrap}
+footer{padding:28px 0 36px;font-size:15px}
+@media(max-width:820px){.w{width:calc(100% - 36px)}nav div a:not(.b){display:none}nav .b{padding:10px 18px}.hero{min-height:calc(100svh - 58px)}.hero>img{object-position:12% 100%;height:66%}.hero:after{background:linear-gradient(#25110acc,#25110a00 20%,#25110a00 34%,#25110a 65%)}.say{margin-block:auto 0;padding:260px 0 36px}.say p{font-size:18px;margin:14px 0 22px}
+.case,.shops{padding:60px 0}.case .top{display:block}.case .top p{margin-top:14px}.grid{grid-template-columns:1fr 1fr;grid-template-rows:380px 230px 230px}.grid .big,.grid .wide{grid-column:span 2;grid-row:auto}.grid b{font-size:24px}.big b{font-size:38px}.grid figcaption{padding:60px 14px 14px;font-size:16px}
+.more,.two,.story{grid-template-columns:1fr}.story .pic{min-height:0;height:420px}.story .txt{padding:48px 18px 60px}.party .w{display:block}.party .b{margin-top:24px}}
+</style></head><body>
+<div class="note">Unofficial design concept, not affiliated with Bedoy’s Bakery. Food photos are stock placeholders.</div>
+<header class="hero" id="top"><img src="https://images.pexels.com/photos/12097596/pexels-photo-12097596.jpeg?auto=compress&amp;w=2000" alt="Trays of conchas and pastries in a bakery case">
+<div class="w"><nav><a class="brand" href="#top">Bedoy’s</a><div><a href="#case">Pan dulce</a><a href="#story">Our story</a><a href="#shops">Hours &amp; locations</a><a class="b" href="tel:+12107362253">Call</a></div></nav></div>
+<div class="w say"><div><h1>Get there while it’s warm.</h1><p>Conchas, cuernitos and polvorones from the Bedoy family, baking in San Antonio since 1961. Doors open at 6 am.</p><div class="btns"><a class="b" href="#shops">Find your bakery</a><a class="b l" href="#case">See the pan dulce</a></div></div></div></header>
+<div class="check"></div>
+<main><section class="case" id="case"><div class="w"><div class="top"><h2>Grab a tray and tongs.</h2><p>The everyday favorites, plus the breads San Antonio waits all year for.</p></div>
+<div class="grid"><figure class="big"><img src="https://images.pexels.com/photos/12097597/pexels-photo-12097597.jpeg?auto=compress&amp;w=1100" alt="Tray of white conchas"><figcaption><b>Conchas</b>White, pink, yellow or chocolate</figcaption></figure>
+<figure><img src="https://images.pexels.com/photos/30403209/pexels-photo-30403209.jpeg?auto=compress&amp;w=1100" alt="Horn-shaped pastries"><figcaption><b>Cuernitos</b>Crumbly but airy</figcaption></figure>
+<figure><img src="https://images.pexels.com/photos/40291695/pexels-photo-40291695.jpeg?auto=compress&amp;w=1100" alt="Pan de muerto dusted with sugar"><figcaption><b>Pan de Muerto</b>For Día de los Muertos</figcaption></figure>
+<figure class="wide"><img src="https://images.pexels.com/photos/41786741/pexels-photo-41786741.jpeg?auto=compress&amp;w=1100" alt="Concha in green, white and red" style="object-position:50% 58%"><figcaption><b>Something for the table</b>Ask what’s fresh today</figcaption></figure></div>
+<div class="more"><div><b>Polvorones</b>Crumbly cookies in pink, vanilla, chocolate or cinnamon.</div><div><b>Rosca de Reyes</b>Baked for Día de los Reyes with the original family recipe.</div></div></div></section>
+<section class="story" id="story"><div class="pic"><img src="https://images.pexels.com/photos/15298890/pexels-photo-15298890.jpeg?auto=compress&amp;w=1500" alt="Baker standing behind trays of conchas" style="object-position:50% 80%"></div><div class="txt"><p class="year">1961</p><h2>Manuel learned from his father. San Antonio got the bakery.</h2><p>Manuel Bedoy learned to bake sweet bread from his father in Mexico. In 1961, he and Emma opened a bakery of their own.</p><p>When the rector of San Fernando Cathedral asked him for a traditional pan de muerto, he baked it, and a family tradition began. Four generations of Bedoys have kept the ovens going since.</p></div></section>
+<section class="shops" id="shops"><div class="w"><h2>Two bakeries. Both open at 6.</h2><div class="two">
+<div class="shop"><div class="check"></div><div class="in"><h3>Hildebrand</h3><p class="hrs">Every day, 6am–8pm</p><p>803 W. Hildebrand, San Antonio, TX 78212</p><div class="btns"><a class="b" href="https://www.google.com/maps/search/?api=1&query=803+W+Hildebrand+San+Antonio+TX+78212">Directions</a><a class="b l" href="tel:+12107362253">210-736-2253</a></div></div></div>
+<div class="shop"><div class="check"></div><div class="in"><h3>Hillcrest</h3><p class="hrs">Tuesday–Sunday, 6am–8pm</p><p>2714 Hillcrest, San Antonio, TX 78228</p><div class="btns"><a class="b" href="https://www.google.com/maps/search/?api=1&query=2714+Hillcrest+San+Antonio+TX+78228">Directions</a><a class="b l" href="tel:+12103612253">210-361-2253</a></div></div></div></div></div></section>
+<section class="party"><div class="w"><div><h2>Feeding a crowd?</h2><p>Family gatherings, office meetings, big celebrations. No event is too small or too big.</p></div><a class="b l" href="mailto:pastries@bedoysbakery.com">Email the bakery</a></div></section></main>
+<footer><div class="w">Design concept only. Business details come from the bakery’s public website, December 2026. Photos from Pexels.</div></footer></body></html>
